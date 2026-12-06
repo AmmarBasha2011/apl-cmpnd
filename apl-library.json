@@ -1,0 +1,20 @@
+{
+  "name": "cmpnd",
+  "package": "cmpnd",
+  "version": "1.0.0",
+  "title": "مكتبة cmpnd — مكتبة cmpnd للغة APL للغة APL",
+  "description": "مكتبة cmpnd للغة APL. كلمات عربية للغة APL تلف حزمة cmpnd.",
+  "entry": "cmpnd_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "cmpnd"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "cmpnd"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-cmpnd"
+}
